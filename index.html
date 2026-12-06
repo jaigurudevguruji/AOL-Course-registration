@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Register for an Art of Living course</title>
+  <meta name="description" content="Register for Art of Living courses: SKY Breath Meditation, Sahaj Samadhi Meditation, Silence Retreat and Sri Sri Yoga. Online and in person." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Marcellus&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#register">Skip to registration</a>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Art of Living courses, home">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <circle cx="20" cy="22" r="7" fill="#E99A2C" />
+        <path d="M4 30c5-6 10-9 16-9s11 3 16 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        <path d="M10 33h20" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+      </svg>
+      <span>Art of Living</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#courses">Courses</a>
+      <a href="#questions">Questions</a>
+      <a class="nav-cta" href="#register">Register</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero: the breath itself -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="breath" aria-hidden="true">
+        <div class="breath-halo"></div>
+        <div class="breath-ring"></div>
+        <div class="breath-sun"></div>
+        <p class="breath-cue">
+          <span class="cue-in">Breathe in</span>
+          <span class="cue-out">Breathe out</span>
+        </p>
+      </div>
+      <div class="hero-copy">
+        <h1 id="hero-title">Learn the breath<br />that changes your day</h1>
+        <p class="lede">
+          Join a live Art of Living course, online or at a centre near you.
+          Certified teachers guide you through SKY Breath Meditation, meditation and yoga
+          in small groups, over a few evenings or a weekend.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#register">Find a course</a>
+          <a class="btn btn-quiet" href="#questions">How the courses work</a>
+        </div>
+      </div>
+      <div class="horizon" aria-hidden="true"></div>
+    </section>
+
+    <!-- What to expect -->
+    <section class="expect" aria-labelledby="expect-title">
+      <h2 id="expect-title" class="visually-hidden">What to expect</h2>
+      <div class="expect-grid">
+        <p><strong>Taught live, never pre-recorded.</strong> You practise with a teacher who can see how you are doing and answer your questions.</p>
+        <p><strong>No experience needed.</strong> Most people arrive having never meditated. You'll sit on a chair or the floor, whichever is comfortable.</p>
+        <p><strong>Yours to keep.</strong> After the course you have a short daily practice you can do at home in about 20 minutes.</p>
+      </div>
+    </section>
+
+    <!-- Registration -->
+    <section id="register" class="register" aria-labelledby="register-title">
+      <div class="register-head">
+        <h2 id="register-title">Register for a course</h2>
+        <p>Three short steps. You'll get a confirmation email with joining details right after.</p>
+      </div>
+
+      <div class="register-layout">
+        <form id="reg-form" class="reg-form" novalidate>
+          <!-- Step 1 -->
+          <fieldset id="courses" class="step" aria-describedby="course-error">
+            <legend><span class="step-num">1</span> Choose a course</legend>
+            <div class="course-list" id="course-list"><!-- rendered by app.js --></div>
+            <p class="field-error" id="course-error" role="alert"></p>
+          </fieldset>
+
+          <!-- Step 2 -->
+          <fieldset class="step" aria-describedby="session-error">
+            <legend><span class="step-num">2</span> Pick a session</legend>
+            <div class="format-filter" role="group" aria-label="Show sessions">
+              <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+              <button type="button" class="filter" data-filter="online" aria-pressed="false">Online</button>
+              <button type="button" class="filter" data-filter="in-person" aria-pressed="false">In person</button>
+            </div>
+            <div class="session-list" id="session-list">
+              <p class="empty-note">Choose a course above to see its upcoming sessions.</p>
+            </div>
+            <p class="field-error" id="session-error" role="alert"></p>
+          </fieldset>
+
+          <!-- Step 3 -->
+          <fieldset class="step">
+            <legend><span class="step-num">3</span> Your details</legend>
+            <div class="field-grid">
+              <div class="field">
+                <label for="firstName">First name</label>
+                <input id="firstName" name="firstName" autocomplete="given-name" required />
+                <p class="field-error" role="alert"></p>
+              </div>
+              <div class="field">
+                <label for="lastName">Last name</label>
+                <input id="lastName" name="lastName" autocomplete="family-name" required />
+                <p class="field-error" role="alert"></p>
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required />
+                <p class="hint">We'll send your joining details here.</p>
+                <p class="field-error" role="alert"></p>
+              </div>
+              <div class="field">
+                <label for="phone">Mobile number</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required />
+                <p class="hint">For a reminder the day before.</p>
+                <p class="field-error" role="alert"></p>
+              </div>
+              <div class="field">
+                <label for="city">City</label>
+                <input id="city" name="city" autocomplete="address-level2" required />
+                <p class="field-error" role="alert"></p>
+              </div>
+              <div class="field">
+                <label for="age">Age group</label>
+                <select id="age" name="age" required>
+                  <option value="">Select</option>
+                  <option>18–24</option>
+                  <option>25–34</option>
+                  <option>35–44</option>
+                  <option>45–59</option>
+                  <option>60 or over</option>
+                </select>
+                <p class="field-error" role="alert"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <span class="label" id="exp-label">Have you meditated before?</span>
+              <div class="choice-row" role="radiogroup" aria-labelledby="exp-label">
+                <label class="choice"><input type="radio" name="experience" value="Never" checked /> <span>Never</span></label>
+                <label class="choice"><input type="radio" name="experience" value="A little" /> <span>A little</span></label>
+                <label class="choice"><input type="radio" name="experience" value="Regularly" /> <span>Regularly</span></label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="health">Anything your teacher should know? <span class="optional">Optional</span></label>
+              <textarea id="health" name="health" rows="3" placeholder="For example: recent surgery, pregnancy, asthma, or a condition that affects breathing"></textarea>
+            </div>
+
+            <div class="field">
+              <label class="check">
+                <input type="checkbox" id="consent" name="consent" required />
+                <span>I agree to the course guidelines and to being contacted about this registration.</span>
+              </label>
+              <p class="field-error" role="alert"></p>
+            </div>
+          </fieldset>
+
+          <!-- Spam trap: hidden from people, bots tend to fill it in -->
+          <div class="visually-hidden" aria-hidden="true">
+            <label for="website">Leave this empty</label>
+            <input id="website" name="website" tabindex="-1" autocomplete="off" />
+          </div>
+
+          <div class="submit-row">
+            <button type="submit" class="btn btn-primary btn-large">Register now</button>
+            <p class="submit-note">You won't be charged today. Pay at the first session or through the link in your email.</p>
+          </div>
+          <p class="field-error submit-error" id="submit-error" role="alert"></p>
+        </form>
+
+        <!-- Live summary -->
+        <aside class="summary" aria-labelledby="summary-title">
+          <div class="summary-card">
+            <h3 id="summary-title">Your registration</h3>
+            <dl>
+              <div><dt>Course</dt><dd id="sum-course" class="is-empty">Not chosen yet</dd></div>
+              <div><dt>Session</dt><dd id="sum-session" class="is-empty">Not chosen yet</dd></div>
+              <div><dt>Where</dt><dd id="sum-where" class="is-empty">—</dd></div>
+              <div class="sum-fee"><dt>Course fee</dt><dd id="sum-fee" class="is-empty">—</dd></div>
+            </dl>
+            <p class="summary-note">Fee concessions are available for students, seniors and anyone for whom cost is a barrier. Ask your teacher.</p>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Confirmation (hidden until submit) -->
+      <div class="confirm" id="confirm" hidden tabindex="-1" aria-live="polite">
+        <div class="confirm-sun" aria-hidden="true"></div>
+        <h2>You're registered, <span id="c-name"></span></h2>
+        <p class="confirm-lede">We've saved your place. A confirmation is on its way to <strong id="c-email"></strong>.</p>
+        <dl class="confirm-details">
+          <div><dt>Course</dt><dd id="c-course"></dd></div>
+          <div><dt>Session</dt><dd id="c-session"></dd></div>
+          <div><dt>Where</dt><dd id="c-where"></dd></div>
+          <div><dt>Reference</dt><dd id="c-ref"></dd></div>
+        </dl>
+        <p class="confirm-tip">Before your first session: eat lightly two hours before, wear loose clothes, and keep a shawl or blanket nearby.</p>
+        <div class="confirm-actions">
+          <button type="button" class="btn btn-primary" id="add-cal">Add to calendar</button>
+          <button type="button" class="btn btn-quiet" id="register-another">Register someone else</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="questions" class="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Questions people ask before they join</h2>
+      <div class="faq-list">
+        <details>
+          <summary>What is SKY Breath Meditation?</summary>
+          <p>Sudarshan Kriya Yoga (SKY) is a rhythmic breathing technique taught in Art of Living Part 1. It's learned step by step with a teacher, and afterwards you practise a short home version daily.</p>
+        </details>
+        <details>
+          <summary>Do I need to attend every session?</summary>
+          <p>Yes. Each session builds on the one before, so please choose dates you can attend in full. If something comes up, reply to your confirmation email and we'll move you to another session.</p>
+        </details>
+        <details>
+          <summary>How do online sessions work?</summary>
+          <p>You join a live video call from home. You'll need a quiet room, a stable internet connection, and your camera on so the teacher can guide you.</p>
+        </details>
+        <details>
+          <summary>Is it suitable if I have a health condition?</summary>
+          <p>Most people can take part. If you are pregnant, have had recent surgery, or have a heart, breathing or psychiatric condition, mention it in the form and your teacher will adapt the practice or advise you.</p>
+        </details>
+        <details>
+          <summary>Can I cancel?</summary>
+          <p>Yes, at any time before the course starts. Since you don't pay today, there's nothing to refund. Just reply to your confirmation email.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Art of Living courses are offered in over 180 countries.</p>
+    <p>Questions about registering? Write to <a href="mailto:courses@example.org">courses@example.org</a></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
